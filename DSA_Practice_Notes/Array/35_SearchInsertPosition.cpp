@@ -22,6 +22,7 @@ nums contains distinct values sorted in ascending order.
 */
 
 //Cách 1: nhưng không đúng yêu cầu là O(logN)
+
 class Solution {
 public:
     int searchInsert(vector<int>& nums, int target) {
